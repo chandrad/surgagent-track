@@ -10,7 +10,7 @@
 
 ## 🎯 What is SurgAgent-Track?
 
-SurgAgent-Track is a benchmark that tests whether AI systems can **intelligently** track surgical instruments — not just accurately, but with reasoning, adaptation, and clinical awareness.
+SurgAgent-Track is a benchmark that tests whether AI systems can **intelligently** track surgical instruments not just accurately, but with reasoning, adaptation, and clinical awareness.
 
 ### The Big Picture
 
@@ -254,10 +254,10 @@ def my_tracker(video_path: str, metadata: dict) -> TrackingPrediction:
 **Dataset**: CC BY-NC-SA 4.0 (CholecTrack20)
 
 ```bibtex
-@misc{surgagenttrack2024,
+@misc{surgagenttrack2026,
   title={SurgAgent-Track: An Agentic Benchmark for Surgical Instrument Tracking},
   author={AgentBeats Competition Team},
-  year={2024},
+  year={2026},
   howpublished={\url{https://github.com/your-org/surgagent-track}}
 }
 ```
