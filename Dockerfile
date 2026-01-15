@@ -27,10 +27,12 @@ RUN pip install --no-cache-dir "a2a-sdk[http-server]" uvicorn python-dotenv
 # Copy application code
 COPY scenarios/ ./scenarios/
 COPY data/annotations/ ./data/annotations/
-COPY data/episodes/ ./data/episodes/
 
-# Note: We don't copy raw video data to keep image size reasonable
-# Episodes are smaller clips suitable for benchmarking
+# Create episodes directory (optional - videos not committed to repo)
+RUN mkdir -p ./data/episodes
+
+# Note: Video files are not included in the Docker image
+# They can be mounted at runtime if needed
 
 # Set environment variables
 ENV PYTHONUNBUFFERED=1
