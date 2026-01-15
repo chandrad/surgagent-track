@@ -1,0 +1,17 @@
+{
+  "id": "medium_01",
+  "difficulty": 2,
+  "fps": 30,
+  "num_frames": 900,
+  "duration_sec": 30,
+  "tool_types": [
+    "unknown"
+  ],
+  "scene_challenges": [
+    "smoke",
+    "bleeding"
+  ],
+  "source_video": "VID01",
+  "start_frame": 22137,
+  "end_frame": 23037
+}

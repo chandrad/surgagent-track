@@ -1,0 +1,49 @@
+# SurgAgent-Track .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files - DO NOT COMMIT
+data/raw/
+data/episodes/*.mp4
+*.mp4
+*.avi
+*.mov
+
+# Keep annotations but not videos
+!data/annotations/
+
+# Temporary
+*.log
+*.tmp
+.cache/
+
+# Build artifacts
+*.egg
+*.whl
+
+# PDF and large docs
+*.pdf

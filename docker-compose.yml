@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  green-agent:
+    build: .
+    container_name: surgagent-track
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+    environment:
+      - LOG_LEVEL=INFO
+      - DATA_DIR=/app/data
+      - RESULTS_DIR=/app/results
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

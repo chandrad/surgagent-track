@@ -1,0 +1,24 @@
+# Core dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+starlette>=0.27.0
+sse-starlette>=1.6.0
+
+# A2A SDK for AgentBeats protocol
+a2a-sdk[http-server]>=0.3.0
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.26.0
+Pillow>=10.0.0
+pycocotools>=2.0.7
+
+# Utilities
+scipy>=1.11.0
+tqdm>=4.66.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0

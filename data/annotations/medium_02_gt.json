@@ -1,0 +1,4595 @@
+[
+  {
+    "frame": 0,
+    "instruments": []
+  },
+  {
+    "frame": 1,
+    "instruments": []
+  },
+  {
+    "frame": 2,
+    "instruments": []
+  },
+  {
+    "frame": 3,
+    "instruments": []
+  },
+  {
+    "frame": 4,
+    "instruments": []
+  },
+  {
+    "frame": 5,
+    "instruments": []
+  },
+  {
+    "frame": 6,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 7,
+    "instruments": []
+  },
+  {
+    "frame": 8,
+    "instruments": []
+  },
+  {
+    "frame": 9,
+    "instruments": []
+  },
+  {
+    "frame": 10,
+    "instruments": []
+  },
+  {
+    "frame": 11,
+    "instruments": []
+  },
+  {
+    "frame": 12,
+    "instruments": []
+  },
+  {
+    "frame": 13,
+    "instruments": []
+  },
+  {
+    "frame": 14,
+    "instruments": []
+  },
+  {
+    "frame": 15,
+    "instruments": []
+  },
+  {
+    "frame": 16,
+    "instruments": []
+  },
+  {
+    "frame": 17,
+    "instruments": []
+  },
+  {
+    "frame": 18,
+    "instruments": []
+  },
+  {
+    "frame": 19,
+    "instruments": []
+  },
+  {
+    "frame": 20,
+    "instruments": []
+  },
+  {
+    "frame": 21,
+    "instruments": []
+  },
+  {
+    "frame": 22,
+    "instruments": []
+  },
+  {
+    "frame": 23,
+    "instruments": []
+  },
+  {
+    "frame": 24,
+    "instruments": []
+  },
+  {
+    "frame": 25,
+    "instruments": []
+  },
+  {
+    "frame": 26,
+    "instruments": []
+  },
+  {
+    "frame": 27,
+    "instruments": []
+  },
+  {
+    "frame": 28,
+    "instruments": []
+  },
+  {
+    "frame": 29,
+    "instruments": []
+  },
+  {
+    "frame": 30,
+    "instruments": []
+  },
+  {
+    "frame": 31,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 32,
+    "instruments": []
+  },
+  {
+    "frame": 33,
+    "instruments": []
+  },
+  {
+    "frame": 34,
+    "instruments": []
+  },
+  {
+    "frame": 35,
+    "instruments": []
+  },
+  {
+    "frame": 36,
+    "instruments": []
+  },
+  {
+    "frame": 37,
+    "instruments": []
+  },
+  {
+    "frame": 38,
+    "instruments": []
+  },
+  {
+    "frame": 39,
+    "instruments": []
+  },
+  {
+    "frame": 40,
+    "instruments": []
+  },
+  {
+    "frame": 41,
+    "instruments": []
+  },
+  {
+    "frame": 42,
+    "instruments": []
+  },
+  {
+    "frame": 43,
+    "instruments": []
+  },
+  {
+    "frame": 44,
+    "instruments": []
+  },
+  {
+    "frame": 45,
+    "instruments": []
+  },
+  {
+    "frame": 46,
+    "instruments": []
+  },
+  {
+    "frame": 47,
+    "instruments": []
+  },
+  {
+    "frame": 48,
+    "instruments": []
+  },
+  {
+    "frame": 49,
+    "instruments": []
+  },
+  {
+    "frame": 50,
+    "instruments": []
+  },
+  {
+    "frame": 51,
+    "instruments": []
+  },
+  {
+    "frame": 52,
+    "instruments": []
+  },
+  {
+    "frame": 53,
+    "instruments": []
+  },
+  {
+    "frame": 54,
+    "instruments": []
+  },
+  {
+    "frame": 55,
+    "instruments": []
+  },
+  {
+    "frame": 56,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 57,
+    "instruments": []
+  },
+  {
+    "frame": 58,
+    "instruments": []
+  },
+  {
+    "frame": 59,
+    "instruments": []
+  },
+  {
+    "frame": 60,
+    "instruments": []
+  },
+  {
+    "frame": 61,
+    "instruments": []
+  },
+  {
+    "frame": 62,
+    "instruments": []
+  },
+  {
+    "frame": 63,
+    "instruments": []
+  },
+  {
+    "frame": 64,
+    "instruments": []
+  },
+  {
+    "frame": 65,
+    "instruments": []
+  },
+  {
+    "frame": 66,
+    "instruments": []
+  },
+  {
+    "frame": 67,
+    "instruments": []
+  },
+  {
+    "frame": 68,
+    "instruments": []
+  },
+  {
+    "frame": 69,
+    "instruments": []
+  },
+  {
+    "frame": 70,
+    "instruments": []
+  },
+  {
+    "frame": 71,
+    "instruments": []
+  },
+  {
+    "frame": 72,
+    "instruments": []
+  },
+  {
+    "frame": 73,
+    "instruments": []
+  },
+  {
+    "frame": 74,
+    "instruments": []
+  },
+  {
+    "frame": 75,
+    "instruments": []
+  },
+  {
+    "frame": 76,
+    "instruments": []
+  },
+  {
+    "frame": 77,
+    "instruments": []
+  },
+  {
+    "frame": 78,
+    "instruments": []
+  },
+  {
+    "frame": 79,
+    "instruments": []
+  },
+  {
+    "frame": 80,
+    "instruments": []
+  },
+  {
+    "frame": 81,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 82,
+    "instruments": []
+  },
+  {
+    "frame": 83,
+    "instruments": []
+  },
+  {
+    "frame": 84,
+    "instruments": []
+  },
+  {
+    "frame": 85,
+    "instruments": []
+  },
+  {
+    "frame": 86,
+    "instruments": []
+  },
+  {
+    "frame": 87,
+    "instruments": []
+  },
+  {
+    "frame": 88,
+    "instruments": []
+  },
+  {
+    "frame": 89,
+    "instruments": []
+  },
+  {
+    "frame": 90,
+    "instruments": []
+  },
+  {
+    "frame": 91,
+    "instruments": []
+  },
+  {
+    "frame": 92,
+    "instruments": []
+  },
+  {
+    "frame": 93,
+    "instruments": []
+  },
+  {
+    "frame": 94,
+    "instruments": []
+  },
+  {
+    "frame": 95,
+    "instruments": []
+  },
+  {
+    "frame": 96,
+    "instruments": []
+  },
+  {
+    "frame": 97,
+    "instruments": []
+  },
+  {
+    "frame": 98,
+    "instruments": []
+  },
+  {
+    "frame": 99,
+    "instruments": []
+  },
+  {
+    "frame": 100,
+    "instruments": []
+  },
+  {
+    "frame": 101,
+    "instruments": []
+  },
+  {
+    "frame": 102,
+    "instruments": []
+  },
+  {
+    "frame": 103,
+    "instruments": []
+  },
+  {
+    "frame": 104,
+    "instruments": []
+  },
+  {
+    "frame": 105,
+    "instruments": []
+  },
+  {
+    "frame": 106,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 107,
+    "instruments": []
+  },
+  {
+    "frame": 108,
+    "instruments": []
+  },
+  {
+    "frame": 109,
+    "instruments": []
+  },
+  {
+    "frame": 110,
+    "instruments": []
+  },
+  {
+    "frame": 111,
+    "instruments": []
+  },
+  {
+    "frame": 112,
+    "instruments": []
+  },
+  {
+    "frame": 113,
+    "instruments": []
+  },
+  {
+    "frame": 114,
+    "instruments": []
+  },
+  {
+    "frame": 115,
+    "instruments": []
+  },
+  {
+    "frame": 116,
+    "instruments": []
+  },
+  {
+    "frame": 117,
+    "instruments": []
+  },
+  {
+    "frame": 118,
+    "instruments": []
+  },
+  {
+    "frame": 119,
+    "instruments": []
+  },
+  {
+    "frame": 120,
+    "instruments": []
+  },
+  {
+    "frame": 121,
+    "instruments": []
+  },
+  {
+    "frame": 122,
+    "instruments": []
+  },
+  {
+    "frame": 123,
+    "instruments": []
+  },
+  {
+    "frame": 124,
+    "instruments": []
+  },
+  {
+    "frame": 125,
+    "instruments": []
+  },
+  {
+    "frame": 126,
+    "instruments": []
+  },
+  {
+    "frame": 127,
+    "instruments": []
+  },
+  {
+    "frame": 128,
+    "instruments": []
+  },
+  {
+    "frame": 129,
+    "instruments": []
+  },
+  {
+    "frame": 130,
+    "instruments": []
+  },
+  {
+    "frame": 131,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 132,
+    "instruments": []
+  },
+  {
+    "frame": 133,
+    "instruments": []
+  },
+  {
+    "frame": 134,
+    "instruments": []
+  },
+  {
+    "frame": 135,
+    "instruments": []
+  },
+  {
+    "frame": 136,
+    "instruments": []
+  },
+  {
+    "frame": 137,
+    "instruments": []
+  },
+  {
+    "frame": 138,
+    "instruments": []
+  },
+  {
+    "frame": 139,
+    "instruments": []
+  },
+  {
+    "frame": 140,
+    "instruments": []
+  },
+  {
+    "frame": 141,
+    "instruments": []
+  },
+  {
+    "frame": 142,
+    "instruments": []
+  },
+  {
+    "frame": 143,
+    "instruments": []
+  },
+  {
+    "frame": 144,
+    "instruments": []
+  },
+  {
+    "frame": 145,
+    "instruments": []
+  },
+  {
+    "frame": 146,
+    "instruments": []
+  },
+  {
+    "frame": 147,
+    "instruments": []
+  },
+  {
+    "frame": 148,
+    "instruments": []
+  },
+  {
+    "frame": 149,
+    "instruments": []
+  },
+  {
+    "frame": 150,
+    "instruments": []
+  },
+  {
+    "frame": 151,
+    "instruments": []
+  },
+  {
+    "frame": 152,
+    "instruments": []
+  },
+  {
+    "frame": 153,
+    "instruments": []
+  },
+  {
+    "frame": 154,
+    "instruments": []
+  },
+  {
+    "frame": 155,
+    "instruments": []
+  },
+  {
+    "frame": 156,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 157,
+    "instruments": []
+  },
+  {
+    "frame": 158,
+    "instruments": []
+  },
+  {
+    "frame": 159,
+    "instruments": []
+  },
+  {
+    "frame": 160,
+    "instruments": []
+  },
+  {
+    "frame": 161,
+    "instruments": []
+  },
+  {
+    "frame": 162,
+    "instruments": []
+  },
+  {
+    "frame": 163,
+    "instruments": []
+  },
+  {
+    "frame": 164,
+    "instruments": []
+  },
+  {
+    "frame": 165,
+    "instruments": []
+  },
+  {
+    "frame": 166,
+    "instruments": []
+  },
+  {
+    "frame": 167,
+    "instruments": []
+  },
+  {
+    "frame": 168,
+    "instruments": []
+  },
+  {
+    "frame": 169,
+    "instruments": []
+  },
+  {
+    "frame": 170,
+    "instruments": []
+  },
+  {
+    "frame": 171,
+    "instruments": []
+  },
+  {
+    "frame": 172,
+    "instruments": []
+  },
+  {
+    "frame": 173,
+    "instruments": []
+  },
+  {
+    "frame": 174,
+    "instruments": []
+  },
+  {
+    "frame": 175,
+    "instruments": []
+  },
+  {
+    "frame": 176,
+    "instruments": []
+  },
+  {
+    "frame": 177,
+    "instruments": []
+  },
+  {
+    "frame": 178,
+    "instruments": []
+  },
+  {
+    "frame": 179,
+    "instruments": []
+  },
+  {
+    "frame": 180,
+    "instruments": []
+  },
+  {
+    "frame": 181,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 182,
+    "instruments": []
+  },
+  {
+    "frame": 183,
+    "instruments": []
+  },
+  {
+    "frame": 184,
+    "instruments": []
+  },
+  {
+    "frame": 185,
+    "instruments": []
+  },
+  {
+    "frame": 186,
+    "instruments": []
+  },
+  {
+    "frame": 187,
+    "instruments": []
+  },
+  {
+    "frame": 188,
+    "instruments": []
+  },
+  {
+    "frame": 189,
+    "instruments": []
+  },
+  {
+    "frame": 190,
+    "instruments": []
+  },
+  {
+    "frame": 191,
+    "instruments": []
+  },
+  {
+    "frame": 192,
+    "instruments": []
+  },
+  {
+    "frame": 193,
+    "instruments": []
+  },
+  {
+    "frame": 194,
+    "instruments": []
+  },
+  {
+    "frame": 195,
+    "instruments": []
+  },
+  {
+    "frame": 196,
+    "instruments": []
+  },
+  {
+    "frame": 197,
+    "instruments": []
+  },
+  {
+    "frame": 198,
+    "instruments": []
+  },
+  {
+    "frame": 199,
+    "instruments": []
+  },
+  {
+    "frame": 200,
+    "instruments": []
+  },
+  {
+    "frame": 201,
+    "instruments": []
+  },
+  {
+    "frame": 202,
+    "instruments": []
+  },
+  {
+    "frame": 203,
+    "instruments": []
+  },
+  {
+    "frame": 204,
+    "instruments": []
+  },
+  {
+    "frame": 205,
+    "instruments": []
+  },
+  {
+    "frame": 206,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 207,
+    "instruments": []
+  },
+  {
+    "frame": 208,
+    "instruments": []
+  },
+  {
+    "frame": 209,
+    "instruments": []
+  },
+  {
+    "frame": 210,
+    "instruments": []
+  },
+  {
+    "frame": 211,
+    "instruments": []
+  },
+  {
+    "frame": 212,
+    "instruments": []
+  },
+  {
+    "frame": 213,
+    "instruments": []
+  },
+  {
+    "frame": 214,
+    "instruments": []
+  },
+  {
+    "frame": 215,
+    "instruments": []
+  },
+  {
+    "frame": 216,
+    "instruments": []
+  },
+  {
+    "frame": 217,
+    "instruments": []
+  },
+  {
+    "frame": 218,
+    "instruments": []
+  },
+  {
+    "frame": 219,
+    "instruments": []
+  },
+  {
+    "frame": 220,
+    "instruments": []
+  },
+  {
+    "frame": 221,
+    "instruments": []
+  },
+  {
+    "frame": 222,
+    "instruments": []
+  },
+  {
+    "frame": 223,
+    "instruments": []
+  },
+  {
+    "frame": 224,
+    "instruments": []
+  },
+  {
+    "frame": 225,
+    "instruments": []
+  },
+  {
+    "frame": 226,
+    "instruments": []
+  },
+  {
+    "frame": 227,
+    "instruments": []
+  },
+  {
+    "frame": 228,
+    "instruments": []
+  },
+  {
+    "frame": 229,
+    "instruments": []
+  },
+  {
+    "frame": 230,
+    "instruments": []
+  },
+  {
+    "frame": 231,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 232,
+    "instruments": []
+  },
+  {
+    "frame": 233,
+    "instruments": []
+  },
+  {
+    "frame": 234,
+    "instruments": []
+  },
+  {
+    "frame": 235,
+    "instruments": []
+  },
+  {
+    "frame": 236,
+    "instruments": []
+  },
+  {
+    "frame": 237,
+    "instruments": []
+  },
+  {
+    "frame": 238,
+    "instruments": []
+  },
+  {
+    "frame": 239,
+    "instruments": []
+  },
+  {
+    "frame": 240,
+    "instruments": []
+  },
+  {
+    "frame": 241,
+    "instruments": []
+  },
+  {
+    "frame": 242,
+    "instruments": []
+  },
+  {
+    "frame": 243,
+    "instruments": []
+  },
+  {
+    "frame": 244,
+    "instruments": []
+  },
+  {
+    "frame": 245,
+    "instruments": []
+  },
+  {
+    "frame": 246,
+    "instruments": []
+  },
+  {
+    "frame": 247,
+    "instruments": []
+  },
+  {
+    "frame": 248,
+    "instruments": []
+  },
+  {
+    "frame": 249,
+    "instruments": []
+  },
+  {
+    "frame": 250,
+    "instruments": []
+  },
+  {
+    "frame": 251,
+    "instruments": []
+  },
+  {
+    "frame": 252,
+    "instruments": []
+  },
+  {
+    "frame": 253,
+    "instruments": []
+  },
+  {
+    "frame": 254,
+    "instruments": []
+  },
+  {
+    "frame": 255,
+    "instruments": []
+  },
+  {
+    "frame": 256,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 257,
+    "instruments": []
+  },
+  {
+    "frame": 258,
+    "instruments": []
+  },
+  {
+    "frame": 259,
+    "instruments": []
+  },
+  {
+    "frame": 260,
+    "instruments": []
+  },
+  {
+    "frame": 261,
+    "instruments": []
+  },
+  {
+    "frame": 262,
+    "instruments": []
+  },
+  {
+    "frame": 263,
+    "instruments": []
+  },
+  {
+    "frame": 264,
+    "instruments": []
+  },
+  {
+    "frame": 265,
+    "instruments": []
+  },
+  {
+    "frame": 266,
+    "instruments": []
+  },
+  {
+    "frame": 267,
+    "instruments": []
+  },
+  {
+    "frame": 268,
+    "instruments": []
+  },
+  {
+    "frame": 269,
+    "instruments": []
+  },
+  {
+    "frame": 270,
+    "instruments": []
+  },
+  {
+    "frame": 271,
+    "instruments": []
+  },
+  {
+    "frame": 272,
+    "instruments": []
+  },
+  {
+    "frame": 273,
+    "instruments": []
+  },
+  {
+    "frame": 274,
+    "instruments": []
+  },
+  {
+    "frame": 275,
+    "instruments": []
+  },
+  {
+    "frame": 276,
+    "instruments": []
+  },
+  {
+    "frame": 277,
+    "instruments": []
+  },
+  {
+    "frame": 278,
+    "instruments": []
+  },
+  {
+    "frame": 279,
+    "instruments": []
+  },
+  {
+    "frame": 280,
+    "instruments": []
+  },
+  {
+    "frame": 281,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 282,
+    "instruments": []
+  },
+  {
+    "frame": 283,
+    "instruments": []
+  },
+  {
+    "frame": 284,
+    "instruments": []
+  },
+  {
+    "frame": 285,
+    "instruments": []
+  },
+  {
+    "frame": 286,
+    "instruments": []
+  },
+  {
+    "frame": 287,
+    "instruments": []
+  },
+  {
+    "frame": 288,
+    "instruments": []
+  },
+  {
+    "frame": 289,
+    "instruments": []
+  },
+  {
+    "frame": 290,
+    "instruments": []
+  },
+  {
+    "frame": 291,
+    "instruments": []
+  },
+  {
+    "frame": 292,
+    "instruments": []
+  },
+  {
+    "frame": 293,
+    "instruments": []
+  },
+  {
+    "frame": 294,
+    "instruments": []
+  },
+  {
+    "frame": 295,
+    "instruments": []
+  },
+  {
+    "frame": 296,
+    "instruments": []
+  },
+  {
+    "frame": 297,
+    "instruments": []
+  },
+  {
+    "frame": 298,
+    "instruments": []
+  },
+  {
+    "frame": 299,
+    "instruments": []
+  },
+  {
+    "frame": 300,
+    "instruments": []
+  },
+  {
+    "frame": 301,
+    "instruments": []
+  },
+  {
+    "frame": 302,
+    "instruments": []
+  },
+  {
+    "frame": 303,
+    "instruments": []
+  },
+  {
+    "frame": 304,
+    "instruments": []
+  },
+  {
+    "frame": 305,
+    "instruments": []
+  },
+  {
+    "frame": 306,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 307,
+    "instruments": []
+  },
+  {
+    "frame": 308,
+    "instruments": []
+  },
+  {
+    "frame": 309,
+    "instruments": []
+  },
+  {
+    "frame": 310,
+    "instruments": []
+  },
+  {
+    "frame": 311,
+    "instruments": []
+  },
+  {
+    "frame": 312,
+    "instruments": []
+  },
+  {
+    "frame": 313,
+    "instruments": []
+  },
+  {
+    "frame": 314,
+    "instruments": []
+  },
+  {
+    "frame": 315,
+    "instruments": []
+  },
+  {
+    "frame": 316,
+    "instruments": []
+  },
+  {
+    "frame": 317,
+    "instruments": []
+  },
+  {
+    "frame": 318,
+    "instruments": []
+  },
+  {
+    "frame": 319,
+    "instruments": []
+  },
+  {
+    "frame": 320,
+    "instruments": []
+  },
+  {
+    "frame": 321,
+    "instruments": []
+  },
+  {
+    "frame": 322,
+    "instruments": []
+  },
+  {
+    "frame": 323,
+    "instruments": []
+  },
+  {
+    "frame": 324,
+    "instruments": []
+  },
+  {
+    "frame": 325,
+    "instruments": []
+  },
+  {
+    "frame": 326,
+    "instruments": []
+  },
+  {
+    "frame": 327,
+    "instruments": []
+  },
+  {
+    "frame": 328,
+    "instruments": []
+  },
+  {
+    "frame": 329,
+    "instruments": []
+  },
+  {
+    "frame": 330,
+    "instruments": []
+  },
+  {
+    "frame": 331,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 332,
+    "instruments": []
+  },
+  {
+    "frame": 333,
+    "instruments": []
+  },
+  {
+    "frame": 334,
+    "instruments": []
+  },
+  {
+    "frame": 335,
+    "instruments": []
+  },
+  {
+    "frame": 336,
+    "instruments": []
+  },
+  {
+    "frame": 337,
+    "instruments": []
+  },
+  {
+    "frame": 338,
+    "instruments": []
+  },
+  {
+    "frame": 339,
+    "instruments": []
+  },
+  {
+    "frame": 340,
+    "instruments": []
+  },
+  {
+    "frame": 341,
+    "instruments": []
+  },
+  {
+    "frame": 342,
+    "instruments": []
+  },
+  {
+    "frame": 343,
+    "instruments": []
+  },
+  {
+    "frame": 344,
+    "instruments": []
+  },
+  {
+    "frame": 345,
+    "instruments": []
+  },
+  {
+    "frame": 346,
+    "instruments": []
+  },
+  {
+    "frame": 347,
+    "instruments": []
+  },
+  {
+    "frame": 348,
+    "instruments": []
+  },
+  {
+    "frame": 349,
+    "instruments": []
+  },
+  {
+    "frame": 350,
+    "instruments": []
+  },
+  {
+    "frame": 351,
+    "instruments": []
+  },
+  {
+    "frame": 352,
+    "instruments": []
+  },
+  {
+    "frame": 353,
+    "instruments": []
+  },
+  {
+    "frame": 354,
+    "instruments": []
+  },
+  {
+    "frame": 355,
+    "instruments": []
+  },
+  {
+    "frame": 356,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 357,
+    "instruments": []
+  },
+  {
+    "frame": 358,
+    "instruments": []
+  },
+  {
+    "frame": 359,
+    "instruments": []
+  },
+  {
+    "frame": 360,
+    "instruments": []
+  },
+  {
+    "frame": 361,
+    "instruments": []
+  },
+  {
+    "frame": 362,
+    "instruments": []
+  },
+  {
+    "frame": 363,
+    "instruments": []
+  },
+  {
+    "frame": 364,
+    "instruments": []
+  },
+  {
+    "frame": 365,
+    "instruments": []
+  },
+  {
+    "frame": 366,
+    "instruments": []
+  },
+  {
+    "frame": 367,
+    "instruments": []
+  },
+  {
+    "frame": 368,
+    "instruments": []
+  },
+  {
+    "frame": 369,
+    "instruments": []
+  },
+  {
+    "frame": 370,
+    "instruments": []
+  },
+  {
+    "frame": 371,
+    "instruments": []
+  },
+  {
+    "frame": 372,
+    "instruments": []
+  },
+  {
+    "frame": 373,
+    "instruments": []
+  },
+  {
+    "frame": 374,
+    "instruments": []
+  },
+  {
+    "frame": 375,
+    "instruments": []
+  },
+  {
+    "frame": 376,
+    "instruments": []
+  },
+  {
+    "frame": 377,
+    "instruments": []
+  },
+  {
+    "frame": 378,
+    "instruments": []
+  },
+  {
+    "frame": 379,
+    "instruments": []
+  },
+  {
+    "frame": 380,
+    "instruments": []
+  },
+  {
+    "frame": 381,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 382,
+    "instruments": []
+  },
+  {
+    "frame": 383,
+    "instruments": []
+  },
+  {
+    "frame": 384,
+    "instruments": []
+  },
+  {
+    "frame": 385,
+    "instruments": []
+  },
+  {
+    "frame": 386,
+    "instruments": []
+  },
+  {
+    "frame": 387,
+    "instruments": []
+  },
+  {
+    "frame": 388,
+    "instruments": []
+  },
+  {
+    "frame": 389,
+    "instruments": []
+  },
+  {
+    "frame": 390,
+    "instruments": []
+  },
+  {
+    "frame": 391,
+    "instruments": []
+  },
+  {
+    "frame": 392,
+    "instruments": []
+  },
+  {
+    "frame": 393,
+    "instruments": []
+  },
+  {
+    "frame": 394,
+    "instruments": []
+  },
+  {
+    "frame": 395,
+    "instruments": []
+  },
+  {
+    "frame": 396,
+    "instruments": []
+  },
+  {
+    "frame": 397,
+    "instruments": []
+  },
+  {
+    "frame": 398,
+    "instruments": []
+  },
+  {
+    "frame": 399,
+    "instruments": []
+  },
+  {
+    "frame": 400,
+    "instruments": []
+  },
+  {
+    "frame": 401,
+    "instruments": []
+  },
+  {
+    "frame": 402,
+    "instruments": []
+  },
+  {
+    "frame": 403,
+    "instruments": []
+  },
+  {
+    "frame": 404,
+    "instruments": []
+  },
+  {
+    "frame": 405,
+    "instruments": []
+  },
+  {
+    "frame": 406,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 407,
+    "instruments": []
+  },
+  {
+    "frame": 408,
+    "instruments": []
+  },
+  {
+    "frame": 409,
+    "instruments": []
+  },
+  {
+    "frame": 410,
+    "instruments": []
+  },
+  {
+    "frame": 411,
+    "instruments": []
+  },
+  {
+    "frame": 412,
+    "instruments": []
+  },
+  {
+    "frame": 413,
+    "instruments": []
+  },
+  {
+    "frame": 414,
+    "instruments": []
+  },
+  {
+    "frame": 415,
+    "instruments": []
+  },
+  {
+    "frame": 416,
+    "instruments": []
+  },
+  {
+    "frame": 417,
+    "instruments": []
+  },
+  {
+    "frame": 418,
+    "instruments": []
+  },
+  {
+    "frame": 419,
+    "instruments": []
+  },
+  {
+    "frame": 420,
+    "instruments": []
+  },
+  {
+    "frame": 421,
+    "instruments": []
+  },
+  {
+    "frame": 422,
+    "instruments": []
+  },
+  {
+    "frame": 423,
+    "instruments": []
+  },
+  {
+    "frame": 424,
+    "instruments": []
+  },
+  {
+    "frame": 425,
+    "instruments": []
+  },
+  {
+    "frame": 426,
+    "instruments": []
+  },
+  {
+    "frame": 427,
+    "instruments": []
+  },
+  {
+    "frame": 428,
+    "instruments": []
+  },
+  {
+    "frame": 429,
+    "instruments": []
+  },
+  {
+    "frame": 430,
+    "instruments": []
+  },
+  {
+    "frame": 431,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 432,
+    "instruments": []
+  },
+  {
+    "frame": 433,
+    "instruments": []
+  },
+  {
+    "frame": 434,
+    "instruments": []
+  },
+  {
+    "frame": 435,
+    "instruments": []
+  },
+  {
+    "frame": 436,
+    "instruments": []
+  },
+  {
+    "frame": 437,
+    "instruments": []
+  },
+  {
+    "frame": 438,
+    "instruments": []
+  },
+  {
+    "frame": 439,
+    "instruments": []
+  },
+  {
+    "frame": 440,
+    "instruments": []
+  },
+  {
+    "frame": 441,
+    "instruments": []
+  },
+  {
+    "frame": 442,
+    "instruments": []
+  },
+  {
+    "frame": 443,
+    "instruments": []
+  },
+  {
+    "frame": 444,
+    "instruments": []
+  },
+  {
+    "frame": 445,
+    "instruments": []
+  },
+  {
+    "frame": 446,
+    "instruments": []
+  },
+  {
+    "frame": 447,
+    "instruments": []
+  },
+  {
+    "frame": 448,
+    "instruments": []
+  },
+  {
+    "frame": 449,
+    "instruments": []
+  },
+  {
+    "frame": 450,
+    "instruments": []
+  },
+  {
+    "frame": 451,
+    "instruments": []
+  },
+  {
+    "frame": 452,
+    "instruments": []
+  },
+  {
+    "frame": 453,
+    "instruments": []
+  },
+  {
+    "frame": 454,
+    "instruments": []
+  },
+  {
+    "frame": 455,
+    "instruments": []
+  },
+  {
+    "frame": 456,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 457,
+    "instruments": []
+  },
+  {
+    "frame": 458,
+    "instruments": []
+  },
+  {
+    "frame": 459,
+    "instruments": []
+  },
+  {
+    "frame": 460,
+    "instruments": []
+  },
+  {
+    "frame": 461,
+    "instruments": []
+  },
+  {
+    "frame": 462,
+    "instruments": []
+  },
+  {
+    "frame": 463,
+    "instruments": []
+  },
+  {
+    "frame": 464,
+    "instruments": []
+  },
+  {
+    "frame": 465,
+    "instruments": []
+  },
+  {
+    "frame": 466,
+    "instruments": []
+  },
+  {
+    "frame": 467,
+    "instruments": []
+  },
+  {
+    "frame": 468,
+    "instruments": []
+  },
+  {
+    "frame": 469,
+    "instruments": []
+  },
+  {
+    "frame": 470,
+    "instruments": []
+  },
+  {
+    "frame": 471,
+    "instruments": []
+  },
+  {
+    "frame": 472,
+    "instruments": []
+  },
+  {
+    "frame": 473,
+    "instruments": []
+  },
+  {
+    "frame": 474,
+    "instruments": []
+  },
+  {
+    "frame": 475,
+    "instruments": []
+  },
+  {
+    "frame": 476,
+    "instruments": []
+  },
+  {
+    "frame": 477,
+    "instruments": []
+  },
+  {
+    "frame": 478,
+    "instruments": []
+  },
+  {
+    "frame": 479,
+    "instruments": []
+  },
+  {
+    "frame": 480,
+    "instruments": []
+  },
+  {
+    "frame": 481,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 482,
+    "instruments": []
+  },
+  {
+    "frame": 483,
+    "instruments": []
+  },
+  {
+    "frame": 484,
+    "instruments": []
+  },
+  {
+    "frame": 485,
+    "instruments": []
+  },
+  {
+    "frame": 486,
+    "instruments": []
+  },
+  {
+    "frame": 487,
+    "instruments": []
+  },
+  {
+    "frame": 488,
+    "instruments": []
+  },
+  {
+    "frame": 489,
+    "instruments": []
+  },
+  {
+    "frame": 490,
+    "instruments": []
+  },
+  {
+    "frame": 491,
+    "instruments": []
+  },
+  {
+    "frame": 492,
+    "instruments": []
+  },
+  {
+    "frame": 493,
+    "instruments": []
+  },
+  {
+    "frame": 494,
+    "instruments": []
+  },
+  {
+    "frame": 495,
+    "instruments": []
+  },
+  {
+    "frame": 496,
+    "instruments": []
+  },
+  {
+    "frame": 497,
+    "instruments": []
+  },
+  {
+    "frame": 498,
+    "instruments": []
+  },
+  {
+    "frame": 499,
+    "instruments": []
+  },
+  {
+    "frame": 500,
+    "instruments": []
+  },
+  {
+    "frame": 501,
+    "instruments": []
+  },
+  {
+    "frame": 502,
+    "instruments": []
+  },
+  {
+    "frame": 503,
+    "instruments": []
+  },
+  {
+    "frame": 504,
+    "instruments": []
+  },
+  {
+    "frame": 505,
+    "instruments": []
+  },
+  {
+    "frame": 506,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 507,
+    "instruments": []
+  },
+  {
+    "frame": 508,
+    "instruments": []
+  },
+  {
+    "frame": 509,
+    "instruments": []
+  },
+  {
+    "frame": 510,
+    "instruments": []
+  },
+  {
+    "frame": 511,
+    "instruments": []
+  },
+  {
+    "frame": 512,
+    "instruments": []
+  },
+  {
+    "frame": 513,
+    "instruments": []
+  },
+  {
+    "frame": 514,
+    "instruments": []
+  },
+  {
+    "frame": 515,
+    "instruments": []
+  },
+  {
+    "frame": 516,
+    "instruments": []
+  },
+  {
+    "frame": 517,
+    "instruments": []
+  },
+  {
+    "frame": 518,
+    "instruments": []
+  },
+  {
+    "frame": 519,
+    "instruments": []
+  },
+  {
+    "frame": 520,
+    "instruments": []
+  },
+  {
+    "frame": 521,
+    "instruments": []
+  },
+  {
+    "frame": 522,
+    "instruments": []
+  },
+  {
+    "frame": 523,
+    "instruments": []
+  },
+  {
+    "frame": 524,
+    "instruments": []
+  },
+  {
+    "frame": 525,
+    "instruments": []
+  },
+  {
+    "frame": 526,
+    "instruments": []
+  },
+  {
+    "frame": 527,
+    "instruments": []
+  },
+  {
+    "frame": 528,
+    "instruments": []
+  },
+  {
+    "frame": 529,
+    "instruments": []
+  },
+  {
+    "frame": 530,
+    "instruments": []
+  },
+  {
+    "frame": 531,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 532,
+    "instruments": []
+  },
+  {
+    "frame": 533,
+    "instruments": []
+  },
+  {
+    "frame": 534,
+    "instruments": []
+  },
+  {
+    "frame": 535,
+    "instruments": []
+  },
+  {
+    "frame": 536,
+    "instruments": []
+  },
+  {
+    "frame": 537,
+    "instruments": []
+  },
+  {
+    "frame": 538,
+    "instruments": []
+  },
+  {
+    "frame": 539,
+    "instruments": []
+  },
+  {
+    "frame": 540,
+    "instruments": []
+  },
+  {
+    "frame": 541,
+    "instruments": []
+  },
+  {
+    "frame": 542,
+    "instruments": []
+  },
+  {
+    "frame": 543,
+    "instruments": []
+  },
+  {
+    "frame": 544,
+    "instruments": []
+  },
+  {
+    "frame": 545,
+    "instruments": []
+  },
+  {
+    "frame": 546,
+    "instruments": []
+  },
+  {
+    "frame": 547,
+    "instruments": []
+  },
+  {
+    "frame": 548,
+    "instruments": []
+  },
+  {
+    "frame": 549,
+    "instruments": []
+  },
+  {
+    "frame": 550,
+    "instruments": []
+  },
+  {
+    "frame": 551,
+    "instruments": []
+  },
+  {
+    "frame": 552,
+    "instruments": []
+  },
+  {
+    "frame": 553,
+    "instruments": []
+  },
+  {
+    "frame": 554,
+    "instruments": []
+  },
+  {
+    "frame": 555,
+    "instruments": []
+  },
+  {
+    "frame": 556,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 557,
+    "instruments": []
+  },
+  {
+    "frame": 558,
+    "instruments": []
+  },
+  {
+    "frame": 559,
+    "instruments": []
+  },
+  {
+    "frame": 560,
+    "instruments": []
+  },
+  {
+    "frame": 561,
+    "instruments": []
+  },
+  {
+    "frame": 562,
+    "instruments": []
+  },
+  {
+    "frame": 563,
+    "instruments": []
+  },
+  {
+    "frame": 564,
+    "instruments": []
+  },
+  {
+    "frame": 565,
+    "instruments": []
+  },
+  {
+    "frame": 566,
+    "instruments": []
+  },
+  {
+    "frame": 567,
+    "instruments": []
+  },
+  {
+    "frame": 568,
+    "instruments": []
+  },
+  {
+    "frame": 569,
+    "instruments": []
+  },
+  {
+    "frame": 570,
+    "instruments": []
+  },
+  {
+    "frame": 571,
+    "instruments": []
+  },
+  {
+    "frame": 572,
+    "instruments": []
+  },
+  {
+    "frame": 573,
+    "instruments": []
+  },
+  {
+    "frame": 574,
+    "instruments": []
+  },
+  {
+    "frame": 575,
+    "instruments": []
+  },
+  {
+    "frame": 576,
+    "instruments": []
+  },
+  {
+    "frame": 577,
+    "instruments": []
+  },
+  {
+    "frame": 578,
+    "instruments": []
+  },
+  {
+    "frame": 579,
+    "instruments": []
+  },
+  {
+    "frame": 580,
+    "instruments": []
+  },
+  {
+    "frame": 581,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 582,
+    "instruments": []
+  },
+  {
+    "frame": 583,
+    "instruments": []
+  },
+  {
+    "frame": 584,
+    "instruments": []
+  },
+  {
+    "frame": 585,
+    "instruments": []
+  },
+  {
+    "frame": 586,
+    "instruments": []
+  },
+  {
+    "frame": 587,
+    "instruments": []
+  },
+  {
+    "frame": 588,
+    "instruments": []
+  },
+  {
+    "frame": 589,
+    "instruments": []
+  },
+  {
+    "frame": 590,
+    "instruments": []
+  },
+  {
+    "frame": 591,
+    "instruments": []
+  },
+  {
+    "frame": 592,
+    "instruments": []
+  },
+  {
+    "frame": 593,
+    "instruments": []
+  },
+  {
+    "frame": 594,
+    "instruments": []
+  },
+  {
+    "frame": 595,
+    "instruments": []
+  },
+  {
+    "frame": 596,
+    "instruments": []
+  },
+  {
+    "frame": 597,
+    "instruments": []
+  },
+  {
+    "frame": 598,
+    "instruments": []
+  },
+  {
+    "frame": 599,
+    "instruments": []
+  },
+  {
+    "frame": 600,
+    "instruments": []
+  },
+  {
+    "frame": 601,
+    "instruments": []
+  },
+  {
+    "frame": 602,
+    "instruments": []
+  },
+  {
+    "frame": 603,
+    "instruments": []
+  },
+  {
+    "frame": 604,
+    "instruments": []
+  },
+  {
+    "frame": 605,
+    "instruments": []
+  },
+  {
+    "frame": 606,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 607,
+    "instruments": []
+  },
+  {
+    "frame": 608,
+    "instruments": []
+  },
+  {
+    "frame": 609,
+    "instruments": []
+  },
+  {
+    "frame": 610,
+    "instruments": []
+  },
+  {
+    "frame": 611,
+    "instruments": []
+  },
+  {
+    "frame": 612,
+    "instruments": []
+  },
+  {
+    "frame": 613,
+    "instruments": []
+  },
+  {
+    "frame": 614,
+    "instruments": []
+  },
+  {
+    "frame": 615,
+    "instruments": []
+  },
+  {
+    "frame": 616,
+    "instruments": []
+  },
+  {
+    "frame": 617,
+    "instruments": []
+  },
+  {
+    "frame": 618,
+    "instruments": []
+  },
+  {
+    "frame": 619,
+    "instruments": []
+  },
+  {
+    "frame": 620,
+    "instruments": []
+  },
+  {
+    "frame": 621,
+    "instruments": []
+  },
+  {
+    "frame": 622,
+    "instruments": []
+  },
+  {
+    "frame": 623,
+    "instruments": []
+  },
+  {
+    "frame": 624,
+    "instruments": []
+  },
+  {
+    "frame": 625,
+    "instruments": []
+  },
+  {
+    "frame": 626,
+    "instruments": []
+  },
+  {
+    "frame": 627,
+    "instruments": []
+  },
+  {
+    "frame": 628,
+    "instruments": []
+  },
+  {
+    "frame": 629,
+    "instruments": []
+  },
+  {
+    "frame": 630,
+    "instruments": []
+  },
+  {
+    "frame": 631,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 632,
+    "instruments": []
+  },
+  {
+    "frame": 633,
+    "instruments": []
+  },
+  {
+    "frame": 634,
+    "instruments": []
+  },
+  {
+    "frame": 635,
+    "instruments": []
+  },
+  {
+    "frame": 636,
+    "instruments": []
+  },
+  {
+    "frame": 637,
+    "instruments": []
+  },
+  {
+    "frame": 638,
+    "instruments": []
+  },
+  {
+    "frame": 639,
+    "instruments": []
+  },
+  {
+    "frame": 640,
+    "instruments": []
+  },
+  {
+    "frame": 641,
+    "instruments": []
+  },
+  {
+    "frame": 642,
+    "instruments": []
+  },
+  {
+    "frame": 643,
+    "instruments": []
+  },
+  {
+    "frame": 644,
+    "instruments": []
+  },
+  {
+    "frame": 645,
+    "instruments": []
+  },
+  {
+    "frame": 646,
+    "instruments": []
+  },
+  {
+    "frame": 647,
+    "instruments": []
+  },
+  {
+    "frame": 648,
+    "instruments": []
+  },
+  {
+    "frame": 649,
+    "instruments": []
+  },
+  {
+    "frame": 650,
+    "instruments": []
+  },
+  {
+    "frame": 651,
+    "instruments": []
+  },
+  {
+    "frame": 652,
+    "instruments": []
+  },
+  {
+    "frame": 653,
+    "instruments": []
+  },
+  {
+    "frame": 654,
+    "instruments": []
+  },
+  {
+    "frame": 655,
+    "instruments": []
+  },
+  {
+    "frame": 656,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 657,
+    "instruments": []
+  },
+  {
+    "frame": 658,
+    "instruments": []
+  },
+  {
+    "frame": 659,
+    "instruments": []
+  },
+  {
+    "frame": 660,
+    "instruments": []
+  },
+  {
+    "frame": 661,
+    "instruments": []
+  },
+  {
+    "frame": 662,
+    "instruments": []
+  },
+  {
+    "frame": 663,
+    "instruments": []
+  },
+  {
+    "frame": 664,
+    "instruments": []
+  },
+  {
+    "frame": 665,
+    "instruments": []
+  },
+  {
+    "frame": 666,
+    "instruments": []
+  },
+  {
+    "frame": 667,
+    "instruments": []
+  },
+  {
+    "frame": 668,
+    "instruments": []
+  },
+  {
+    "frame": 669,
+    "instruments": []
+  },
+  {
+    "frame": 670,
+    "instruments": []
+  },
+  {
+    "frame": 671,
+    "instruments": []
+  },
+  {
+    "frame": 672,
+    "instruments": []
+  },
+  {
+    "frame": 673,
+    "instruments": []
+  },
+  {
+    "frame": 674,
+    "instruments": []
+  },
+  {
+    "frame": 675,
+    "instruments": []
+  },
+  {
+    "frame": 676,
+    "instruments": []
+  },
+  {
+    "frame": 677,
+    "instruments": []
+  },
+  {
+    "frame": 678,
+    "instruments": []
+  },
+  {
+    "frame": 679,
+    "instruments": []
+  },
+  {
+    "frame": 680,
+    "instruments": []
+  },
+  {
+    "frame": 681,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 682,
+    "instruments": []
+  },
+  {
+    "frame": 683,
+    "instruments": []
+  },
+  {
+    "frame": 684,
+    "instruments": []
+  },
+  {
+    "frame": 685,
+    "instruments": []
+  },
+  {
+    "frame": 686,
+    "instruments": []
+  },
+  {
+    "frame": 687,
+    "instruments": []
+  },
+  {
+    "frame": 688,
+    "instruments": []
+  },
+  {
+    "frame": 689,
+    "instruments": []
+  },
+  {
+    "frame": 690,
+    "instruments": []
+  },
+  {
+    "frame": 691,
+    "instruments": []
+  },
+  {
+    "frame": 692,
+    "instruments": []
+  },
+  {
+    "frame": 693,
+    "instruments": []
+  },
+  {
+    "frame": 694,
+    "instruments": []
+  },
+  {
+    "frame": 695,
+    "instruments": []
+  },
+  {
+    "frame": 696,
+    "instruments": []
+  },
+  {
+    "frame": 697,
+    "instruments": []
+  },
+  {
+    "frame": 698,
+    "instruments": []
+  },
+  {
+    "frame": 699,
+    "instruments": []
+  },
+  {
+    "frame": 700,
+    "instruments": []
+  },
+  {
+    "frame": 701,
+    "instruments": []
+  },
+  {
+    "frame": 702,
+    "instruments": []
+  },
+  {
+    "frame": 703,
+    "instruments": []
+  },
+  {
+    "frame": 704,
+    "instruments": []
+  },
+  {
+    "frame": 705,
+    "instruments": []
+  },
+  {
+    "frame": 706,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 707,
+    "instruments": []
+  },
+  {
+    "frame": 708,
+    "instruments": []
+  },
+  {
+    "frame": 709,
+    "instruments": []
+  },
+  {
+    "frame": 710,
+    "instruments": []
+  },
+  {
+    "frame": 711,
+    "instruments": []
+  },
+  {
+    "frame": 712,
+    "instruments": []
+  },
+  {
+    "frame": 713,
+    "instruments": []
+  },
+  {
+    "frame": 714,
+    "instruments": []
+  },
+  {
+    "frame": 715,
+    "instruments": []
+  },
+  {
+    "frame": 716,
+    "instruments": []
+  },
+  {
+    "frame": 717,
+    "instruments": []
+  },
+  {
+    "frame": 718,
+    "instruments": []
+  },
+  {
+    "frame": 719,
+    "instruments": []
+  },
+  {
+    "frame": 720,
+    "instruments": []
+  },
+  {
+    "frame": 721,
+    "instruments": []
+  },
+  {
+    "frame": 722,
+    "instruments": []
+  },
+  {
+    "frame": 723,
+    "instruments": []
+  },
+  {
+    "frame": 724,
+    "instruments": []
+  },
+  {
+    "frame": 725,
+    "instruments": []
+  },
+  {
+    "frame": 726,
+    "instruments": []
+  },
+  {
+    "frame": 727,
+    "instruments": []
+  },
+  {
+    "frame": 728,
+    "instruments": []
+  },
+  {
+    "frame": 729,
+    "instruments": []
+  },
+  {
+    "frame": 730,
+    "instruments": []
+  },
+  {
+    "frame": 731,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 732,
+    "instruments": []
+  },
+  {
+    "frame": 733,
+    "instruments": []
+  },
+  {
+    "frame": 734,
+    "instruments": []
+  },
+  {
+    "frame": 735,
+    "instruments": []
+  },
+  {
+    "frame": 736,
+    "instruments": []
+  },
+  {
+    "frame": 737,
+    "instruments": []
+  },
+  {
+    "frame": 738,
+    "instruments": []
+  },
+  {
+    "frame": 739,
+    "instruments": []
+  },
+  {
+    "frame": 740,
+    "instruments": []
+  },
+  {
+    "frame": 741,
+    "instruments": []
+  },
+  {
+    "frame": 742,
+    "instruments": []
+  },
+  {
+    "frame": 743,
+    "instruments": []
+  },
+  {
+    "frame": 744,
+    "instruments": []
+  },
+  {
+    "frame": 745,
+    "instruments": []
+  },
+  {
+    "frame": 746,
+    "instruments": []
+  },
+  {
+    "frame": 747,
+    "instruments": []
+  },
+  {
+    "frame": 748,
+    "instruments": []
+  },
+  {
+    "frame": 749,
+    "instruments": []
+  },
+  {
+    "frame": 750,
+    "instruments": []
+  },
+  {
+    "frame": 751,
+    "instruments": []
+  },
+  {
+    "frame": 752,
+    "instruments": []
+  },
+  {
+    "frame": 753,
+    "instruments": []
+  },
+  {
+    "frame": 754,
+    "instruments": []
+  },
+  {
+    "frame": 755,
+    "instruments": []
+  },
+  {
+    "frame": 756,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 757,
+    "instruments": []
+  },
+  {
+    "frame": 758,
+    "instruments": []
+  },
+  {
+    "frame": 759,
+    "instruments": []
+  },
+  {
+    "frame": 760,
+    "instruments": []
+  },
+  {
+    "frame": 761,
+    "instruments": []
+  },
+  {
+    "frame": 762,
+    "instruments": []
+  },
+  {
+    "frame": 763,
+    "instruments": []
+  },
+  {
+    "frame": 764,
+    "instruments": []
+  },
+  {
+    "frame": 765,
+    "instruments": []
+  },
+  {
+    "frame": 766,
+    "instruments": []
+  },
+  {
+    "frame": 767,
+    "instruments": []
+  },
+  {
+    "frame": 768,
+    "instruments": []
+  },
+  {
+    "frame": 769,
+    "instruments": []
+  },
+  {
+    "frame": 770,
+    "instruments": []
+  },
+  {
+    "frame": 771,
+    "instruments": []
+  },
+  {
+    "frame": 772,
+    "instruments": []
+  },
+  {
+    "frame": 773,
+    "instruments": []
+  },
+  {
+    "frame": 774,
+    "instruments": []
+  },
+  {
+    "frame": 775,
+    "instruments": []
+  },
+  {
+    "frame": 776,
+    "instruments": []
+  },
+  {
+    "frame": 777,
+    "instruments": []
+  },
+  {
+    "frame": 778,
+    "instruments": []
+  },
+  {
+    "frame": 779,
+    "instruments": []
+  },
+  {
+    "frame": 780,
+    "instruments": []
+  },
+  {
+    "frame": 781,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 782,
+    "instruments": []
+  },
+  {
+    "frame": 783,
+    "instruments": []
+  },
+  {
+    "frame": 784,
+    "instruments": []
+  },
+  {
+    "frame": 785,
+    "instruments": []
+  },
+  {
+    "frame": 786,
+    "instruments": []
+  },
+  {
+    "frame": 787,
+    "instruments": []
+  },
+  {
+    "frame": 788,
+    "instruments": []
+  },
+  {
+    "frame": 789,
+    "instruments": []
+  },
+  {
+    "frame": 790,
+    "instruments": []
+  },
+  {
+    "frame": 791,
+    "instruments": []
+  },
+  {
+    "frame": 792,
+    "instruments": []
+  },
+  {
+    "frame": 793,
+    "instruments": []
+  },
+  {
+    "frame": 794,
+    "instruments": []
+  },
+  {
+    "frame": 795,
+    "instruments": []
+  },
+  {
+    "frame": 796,
+    "instruments": []
+  },
+  {
+    "frame": 797,
+    "instruments": []
+  },
+  {
+    "frame": 798,
+    "instruments": []
+  },
+  {
+    "frame": 799,
+    "instruments": []
+  },
+  {
+    "frame": 800,
+    "instruments": []
+  },
+  {
+    "frame": 801,
+    "instruments": []
+  },
+  {
+    "frame": 802,
+    "instruments": []
+  },
+  {
+    "frame": 803,
+    "instruments": []
+  },
+  {
+    "frame": 804,
+    "instruments": []
+  },
+  {
+    "frame": 805,
+    "instruments": []
+  },
+  {
+    "frame": 806,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 807,
+    "instruments": []
+  },
+  {
+    "frame": 808,
+    "instruments": []
+  },
+  {
+    "frame": 809,
+    "instruments": []
+  },
+  {
+    "frame": 810,
+    "instruments": []
+  },
+  {
+    "frame": 811,
+    "instruments": []
+  },
+  {
+    "frame": 812,
+    "instruments": []
+  },
+  {
+    "frame": 813,
+    "instruments": []
+  },
+  {
+    "frame": 814,
+    "instruments": []
+  },
+  {
+    "frame": 815,
+    "instruments": []
+  },
+  {
+    "frame": 816,
+    "instruments": []
+  },
+  {
+    "frame": 817,
+    "instruments": []
+  },
+  {
+    "frame": 818,
+    "instruments": []
+  },
+  {
+    "frame": 819,
+    "instruments": []
+  },
+  {
+    "frame": 820,
+    "instruments": []
+  },
+  {
+    "frame": 821,
+    "instruments": []
+  },
+  {
+    "frame": 822,
+    "instruments": []
+  },
+  {
+    "frame": 823,
+    "instruments": []
+  },
+  {
+    "frame": 824,
+    "instruments": []
+  },
+  {
+    "frame": 825,
+    "instruments": []
+  },
+  {
+    "frame": 826,
+    "instruments": []
+  },
+  {
+    "frame": 827,
+    "instruments": []
+  },
+  {
+    "frame": 828,
+    "instruments": []
+  },
+  {
+    "frame": 829,
+    "instruments": []
+  },
+  {
+    "frame": 830,
+    "instruments": []
+  },
+  {
+    "frame": 831,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 832,
+    "instruments": []
+  },
+  {
+    "frame": 833,
+    "instruments": []
+  },
+  {
+    "frame": 834,
+    "instruments": []
+  },
+  {
+    "frame": 835,
+    "instruments": []
+  },
+  {
+    "frame": 836,
+    "instruments": []
+  },
+  {
+    "frame": 837,
+    "instruments": []
+  },
+  {
+    "frame": 838,
+    "instruments": []
+  },
+  {
+    "frame": 839,
+    "instruments": []
+  },
+  {
+    "frame": 840,
+    "instruments": []
+  },
+  {
+    "frame": 841,
+    "instruments": []
+  },
+  {
+    "frame": 842,
+    "instruments": []
+  },
+  {
+    "frame": 843,
+    "instruments": []
+  },
+  {
+    "frame": 844,
+    "instruments": []
+  },
+  {
+    "frame": 845,
+    "instruments": []
+  },
+  {
+    "frame": 846,
+    "instruments": []
+  },
+  {
+    "frame": 847,
+    "instruments": []
+  },
+  {
+    "frame": 848,
+    "instruments": []
+  },
+  {
+    "frame": 849,
+    "instruments": []
+  },
+  {
+    "frame": 850,
+    "instruments": []
+  },
+  {
+    "frame": 851,
+    "instruments": []
+  },
+  {
+    "frame": 852,
+    "instruments": []
+  },
+  {
+    "frame": 853,
+    "instruments": []
+  },
+  {
+    "frame": 854,
+    "instruments": []
+  },
+  {
+    "frame": 855,
+    "instruments": []
+  },
+  {
+    "frame": 856,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 857,
+    "instruments": []
+  },
+  {
+    "frame": 858,
+    "instruments": []
+  },
+  {
+    "frame": 859,
+    "instruments": []
+  },
+  {
+    "frame": 860,
+    "instruments": []
+  },
+  {
+    "frame": 861,
+    "instruments": []
+  },
+  {
+    "frame": 862,
+    "instruments": []
+  },
+  {
+    "frame": 863,
+    "instruments": []
+  },
+  {
+    "frame": 864,
+    "instruments": []
+  },
+  {
+    "frame": 865,
+    "instruments": []
+  },
+  {
+    "frame": 866,
+    "instruments": []
+  },
+  {
+    "frame": 867,
+    "instruments": []
+  },
+  {
+    "frame": 868,
+    "instruments": []
+  },
+  {
+    "frame": 869,
+    "instruments": []
+  },
+  {
+    "frame": 870,
+    "instruments": []
+  },
+  {
+    "frame": 871,
+    "instruments": []
+  },
+  {
+    "frame": 872,
+    "instruments": []
+  },
+  {
+    "frame": 873,
+    "instruments": []
+  },
+  {
+    "frame": 874,
+    "instruments": []
+  },
+  {
+    "frame": 875,
+    "instruments": []
+  },
+  {
+    "frame": 876,
+    "instruments": []
+  },
+  {
+    "frame": 877,
+    "instruments": []
+  },
+  {
+    "frame": 878,
+    "instruments": []
+  },
+  {
+    "frame": 879,
+    "instruments": []
+  },
+  {
+    "frame": 880,
+    "instruments": []
+  },
+  {
+    "frame": 881,
+    "instruments": [
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      },
+      {
+        "track_id": 0,
+        "tool_type": "grasper",
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 882,
+    "instruments": []
+  },
+  {
+    "frame": 883,
+    "instruments": []
+  },
+  {
+    "frame": 884,
+    "instruments": []
+  },
+  {
+    "frame": 885,
+    "instruments": []
+  },
+  {
+    "frame": 886,
+    "instruments": []
+  },
+  {
+    "frame": 887,
+    "instruments": []
+  },
+  {
+    "frame": 888,
+    "instruments": []
+  },
+  {
+    "frame": 889,
+    "instruments": []
+  },
+  {
+    "frame": 890,
+    "instruments": []
+  },
+  {
+    "frame": 891,
+    "instruments": []
+  },
+  {
+    "frame": 892,
+    "instruments": []
+  },
+  {
+    "frame": 893,
+    "instruments": []
+  },
+  {
+    "frame": 894,
+    "instruments": []
+  },
+  {
+    "frame": 895,
+    "instruments": []
+  },
+  {
+    "frame": 896,
+    "instruments": []
+  },
+  {
+    "frame": 897,
+    "instruments": []
+  },
+  {
+    "frame": 898,
+    "instruments": []
+  },
+  {
+    "frame": 899,
+    "instruments": []
+  }
+]

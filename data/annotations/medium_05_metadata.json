@@ -1,0 +1,16 @@
+{
+  "id": "medium_05",
+  "difficulty": 2,
+  "fps": 30,
+  "num_frames": 900,
+  "duration_sec": 30,
+  "tool_types": [
+    "unknown"
+  ],
+  "scene_challenges": [
+    "smoke"
+  ],
+  "source_video": "VID12",
+  "start_frame": 14246,
+  "end_frame": 15146
+}

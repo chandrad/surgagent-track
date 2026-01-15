@@ -1,0 +1,15 @@
+{
+    "id": "easy_01",
+    "difficulty": 1,
+    "fps": 30,
+    "num_frames": 900,
+    "duration_sec": 30,
+    "tool_types": [
+        "grasper",
+        "bipolar"
+    ],
+    "scene_challenges": [],
+    "source_video": "VID01",
+    "start_frame": 0,
+    "end_frame": 900
+}

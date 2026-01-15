@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "surgagent-track"
+version = "0.1.0"
+description = "SurgAgent-Track: Agentic Surgical Instrument Tracking Benchmark"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "a2a-sdk>=0.3.5",
+    "google-adk>=1.14.1",
+    "google-genai>=1.36.0",
+    "fastapi>=0.104.1",
+    "uvicorn[standard]>=0.24.0",
+    "pydantic>=2.5.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "pycocotools>=2.0.7",
+    "python-dotenv>=1.0.0",
+    "loguru>=0.7.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+surgagent-run = "surgagent.run_scenario:main"
+
+[tool.uv]
+package = true
+dev-dependencies = [
+    "pytest>=7.4.3",
+    "mypy>=1.8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/surgagent"]
